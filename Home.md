@@ -1,10 +1,10 @@
 Tehnikalije
------------
+===========
 
 Od vrste analize je odvisno, kako natančno drevo hočeš. Na primer, razlikuješ med return True in return False, ali gledaš samo, da je return.
 
 Podatki
-.......
+-------
 
 - Ročno napisani programi, ki delajo isto ("inteligentno plonkanje"), ki delajo na različne načine, ne delajo, tipične napake...
 - Programi študentov
@@ -17,7 +17,7 @@ Primeri:
 
 
 Statična analiza
-----------------
+================
 
 Poskušamo avtomatsko odkriti "koncepte", ki jih zaznamo z nekim delom AST, ki se pogosto pojavlja v funkcijah, ki implementirajo določeno reč. Funkcije, ki jih imamo, so programi, ki so jih napisali študenti.
 
@@ -35,7 +35,7 @@ Poskušamo avtomatsko odkriti "koncepte", ki jih zaznamo z nekim delom AST, ki s
 2. Lahko gledaš, kdaj se v rešitvi pojavi pravilno implementiran koncept (če ni sintaktične napake).
 
 Dinamična analiza
------------------
+=================
 
 Kaj se z AST dogaja v času - kako raste z vsakim shranjevanjem/poganjanjem testa? Razlika v primerjavi s Timom: (a) on gleda nize, mi AST, (b) pravzaprav ne gledamo AST, temveč razvoj koncepta v AST-ju. Npr. s kakšnimi koraki študent pride do "any" -- se vsem zaplete na isti način, delajo isto napako, jo odpravijo z enakimi poskusi in koraki. Torej: mi se zavedamo semantike.
 
