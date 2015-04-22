@@ -1,0 +1,41 @@
+Tehnikalije
+-----------
+
+Od vrste analize je odvisno, kako natančno drevo hočeš. Na primer, razlikuješ med return True in return False, ali gledaš samo, da je return.
+
+Podatki
+.......
+
+- Ročno napisani programi, ki delajo isto ("inteligentno plonkanje"), ki delajo na različne načine, ne delajo, tipične napake...
+- Programi študentov
+
+Primeri:
+
+- Ali je število praštevilo
+- So vsi elementi sodi
+
+
+
+Statična analiza
+----------------
+
+Poskušamo avtomatsko odkriti "koncepte", ki jih zaznamo z nekim delom AST, ki se pogosto pojavlja v funkcijah, ki implementirajo določeno reč. Funkcije, ki jih imamo, so programi, ki so jih napisali študenti.
+
+1. Funkcije, ki delajo.
+2. Funkcije, ki ne delajo.
+3. Funckije, ki delajo nekaj drugega.
+
+1 vs. 3: avtomatsko odkrivanje konceptov. Npr. vidiš, kaj je skupnega funkcijam, ki implementirajo "any" (npr. določanje praštevilskosti, vsi elementi seznama so sodi), za razliko od tistih, ki delajo nekaj drugega.
+
+1 vs. 2: kakšne napake pogosto delajo. To primerjavo lahko delaš na zaporednih posnetkih študentskih izdelkov, ker lahko vidiš, kdo preživi teste in kdo ne.
+
+1 vs. 1: isto funkcijo se da napisati na različne načine: lahko avtomatsko razvrstimo študentske izdelke glede na način reševanja. Torej: če bi asistent rekel, nekateri ste rešili tako, nekateri pa tako ... lahko te skupine dobimo tudi avtomatsko. Znotraj skupine so seveda razlike, ideja pa je za vso skupino ista. (Lahko se zgodi, da eni uporabijo for, eni while, v bistvu pa je isto...)
+
+1. Primerjaš lahko zadnjo nedelujočo in prvo delujočo verzijo - vidiš, kje mu je kliknilo. Tu se lahko zgodi, da je bil koncept že pravi (naredil je "any"), je pa pozabil neko drobnarijo, npr. zatipkal se je pri nekem imenu.
+2. Lahko gledaš, kdaj se v rešitvi pojavi pravilno implementiran koncept (če ni sintaktične napake).
+
+Dinamična analiza
+-----------------
+
+Kaj se z AST dogaja v času - kako raste z vsakim shranjevanjem/poganjanjem testa? Razlika v primerjavi s Timom: (a) on gleda nize, mi AST, (b) pravzaprav ne gledamo AST, temveč razvoj koncepta v AST-ju. Npr. s kakšnimi koraki študent pride do "any" -- se vsem zaplete na isti način, delajo isto napako, jo odpravijo z enakimi poskusi in koraki. Torej: mi se zavedamo semantike.
+
