@@ -54,4 +54,4 @@ Dnevnik
 
 - ponovno analiza ugotavljanja praštevilskosti na "umetnih programih"
 - kaj je uporabnega v domačih nalogah Programiranja 1 na PeF - obetavna je "Govorice"
-- literatura: Kelly Rivers, http://www.krivers.net/.
+- literatura: Kelly Rivers, http://www.krivers.net/. Razmisliti, kaj bo novega, kako dopolniti to kar obstaja.
