@@ -62,3 +62,5 @@ Dnevnik
 
 - Vzorca P in Q, pri čemer je P podgraf Q. Če imata enako število pojavitev, P ni zanimiv - vedno, ko imaš P, imaš tudi Q.
 - Modul lahko izpustiš.
+
+- najt funkcijo, pri kateri dobim zanimive vzorce in pri trenutni natančnosti vidim podobnosti/različnosti med rešitvami
