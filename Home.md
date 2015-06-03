@@ -55,3 +55,10 @@ Dnevnik
 - ponovno analiza ugotavljanja praštevilskosti na "umetnih programih"
 - kaj je uporabnega v domačih nalogah Programiranja 1 na PeF - obetavna je "Govorice"
 - literatura: Kelly Rivers, http://www.krivers.net/. Razmisliti, kaj bo novega, kako dopolniti to kar obstaja.
+
+
+3. junij
+--------
+
+- Vzorca P in Q, pri čemer je P podgraf Q. Če imata enako število pojavitev, P ni zanimiv - vedno, ko imaš P, imaš tudi Q.
+- Modul lahko izpustiš.
