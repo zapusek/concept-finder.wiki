@@ -64,3 +64,8 @@ Dnevnik
 - Modul lahko izpustiš.
 
 - najt funkcijo, pri kateri dobim zanimive vzorce in pri trenutni natančnosti vidim podobnosti/različnosti med rešitvami
+
+23. november
+------------
+
+- CodeQ
